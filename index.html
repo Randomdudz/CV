@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f2e9">
+  <title>Marlon Chappat — Communication, événementiel & création</title>
+  <meta name="description" content="CV de Marlon Chappat : expériences, formation, compétences, langues, filmographie et contact.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M10 2h4v6h6v4h-4v4h-4v6H8v-6H2v-4h6V8h2z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M10 2h4v3h3v3h3v3h3v3h-3v8h-6v-7h-4v7H4v-8H1v-3h3V8h3V5h3z"/></symbol>
+    <symbol id="i-case" viewBox="0 0 24 24"><path d="M8 2h8v4h6v15H2V6h6zm2 2v2h4V4zM4 8v5h6v-2h4v2h6V8zm0 7v4h16v-4h-6v2h-4v-2z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h8v2h4V3h8v17h-8v2h-4v-2H2zm2 2v13h6V7H8V5zm12 0v2h-2v11h6V5z"/></symbol>
+    <symbol id="i-skill" viewBox="0 0 24 24"><path d="M10 1h4v4h4v3h4v8h-4v3h-4v4h-4v-4H6v-3H2V8h4V5h4zm0 6v3H7v4h3v3h4v-3h3v-4h-3V7z"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><path d="M2 2h20v20H2zm3 3v3h3V5zm0 6v3h3v-3zm0 6v2h3v-2zM16 5v3h3V5zm0 6v3h3v-3zm0 6v2h3v-2zM10 5v14h4V5z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M2 4h20v16H2zm2 3v2h3v3h3v3h4v-3h3V9h3V7h-3v2h-3v3h-4V9H7V7zm0 6v5h16v-5h-3v3H7v-3z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 3h3v3h3v3h3v6h-3v3h-3v3h-3v-6H3V9h9zm3 6v6h3V9z"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M10 2h4v12h4v-4h4v8h-4v4H6v-4H2v-8h4v4h4z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M6 2h12v3h3v10h-3v3h-3v4H9v-4H6v-3H3V5h3zm3 5v6h6V7z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M3 2h5v6H6v4h3v3h3v3h4v-2h6v5h-3v2h-6v-3H9v-3H6v-3H3V9H1V5h2z"/></symbol>
+  </defs></svg>
+  <div class="site-wrap">
+    <header class="topbar">
+      <a href="#accueil" class="brand" aria-label="Marlon Chappat, accueil"><span class="brand-mark"><svg><use href="#i-star"/></svg></span><span>marlon<span class="brand-dot">.</span></span></a>
+      <a class="top-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </header>
+    <main class="workspace">
+      <aside class="sidebar">
+        <nav aria-label="Rubriques du portfolio">
+          <a href="#accueil" data-page="accueil" aria-current="page"><svg><use href="#i-home"/></svg><span>Accueil</span><small>01</small></a>
+          <a href="#experiences" data-page="experiences"><svg><use href="#i-case"/></svg><span>Expériences</span><small>02</small></a>
+          <a href="#formation" data-page="formation"><svg><use href="#i-book"/></svg><span>Formation</span><small>03</small></a>
+          <a href="#competences" data-page="competences"><svg><use href="#i-skill"/></svg><span>Compétences</span><small>04</small></a>
+          <a href="#cinema" data-page="cinema"><svg><use href="#i-film"/></svg><span>Filmographie</span><small>05</small></a>
+          <a href="#contact" data-page="contact"><svg><use href="#i-mail"/></svg><span>Contact</span><small>06</small></a>
+        </nav>
+        <div class="sidebar-bottom"><a href="assets/Marlon-Chappat-CV.pdf" download class="download"><svg><use href="#i-down"/></svg> CV en PDF <span>↗</span></a></div>
+      </aside>
+      <div class="window">
+        <div class="window-bar"><div><span class="status-dot"></span><span id="window-name">marlon — accueil</span></div><span class="window-decoration" aria-hidden="true">― □ ×</span></div>
+        <div id="page-container" tabindex="-1"></div>
+        <div class="window-status"><span id="page-count">01 / 06</span></div>
+      </div>
+    </main>
+    <footer><span>© <span id="year"></span> Marlon Chappat</span></footer>
+  </div>
+  <template id="page-accueil">
+    <section class="home-page" aria-labelledby="home-title">
+      <div class="home-intro"><h1 id="home-title">Marlon<br>Chappat</h1><p class="profession">Communication /<br>Marketing événementiel</p><a class="primary-button" href="#experiences">Expériences <svg><use href="#i-arrow"/></svg></a><div class="home-location"><svg><use href="#i-pin"/></svg> Les Lilas, 93260 · France</div></div>
+      <div class="portrait-world"><img class="landscape" src="assets/pixel-landscape.svg" alt="" aria-hidden="true"><div class="portrait-frame"><img src="assets/marlon-chappat.png" alt="Portrait de Marlon Chappat" width="181" height="211"><span class="portrait-corner a"></span><span class="portrait-corner b"></span></div></div>
+    </section>
+  </template>
+  <noscript><div class="noscript">Activez JavaScript pour explorer le portfolio interactif, ou <a href="assets/Marlon-Chappat-CV.pdf">consultez le CV complet en PDF</a>.</div></noscript>
+  <script src="app.js" defer></script>
+</body>
+</html>
